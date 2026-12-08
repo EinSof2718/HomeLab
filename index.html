@@ -1,0 +1,77 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="grid">
+            <header class="header">
+                <h1>Home Lab</h1>
+                <p>Как собрать домашнюю лабораторию: виртуализация, сеть и DNS</p>
+            </header>
+
+            <nav class="menu">
+                <ul>
+                    <li>
+                        <a href="index.html" aria-current="page">Главная</a>
+                        <a href="stack.html">Компоненты</a>
+                        <a href="setup.html">Порядок работ</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <main class="main">
+                <selection class="intro">
+                    <img src="images/rack.svg" alt="Стойка с серверами">
+                    <h2>Что такое home lab</h2>
+                    <p>Home lab — это домашняя сеть и серверы для экспериментов: виртуальные машины, контейнеры, свой DNS, файрвол и сервисы, которые работают круглые сутки</p>
+                    <p>В заметках собран путь от чистого сервера до защищённой сети: что ставить, в каком порядке и на что обращать внимание</p>
+                </selection>
+
+                <section>
+                    <h2>Видео</h2>
+                    <video controls preload="metadata" poster="media/lab-demo-poster.png">
+                        <source src="media/lab-demo.mp4" type="video/mp4">
+                        Ваш браузер не поддерживает воспроизведение видео
+                    </video>
+                    <p class="caption">Проверка состояния сервисов лаборатории</p>
+                </section>
+
+                <section>
+                    <h2>С чего начать</h2>
+                    <div class="cards">
+                        <article class="card">
+                            <img src="images/proxmox.svg" alt="Виртуальные машины и контейнеры">
+                            <h3>Proxmox</h3>
+                            <p>Гипервизор, на котором держится вся лаборатория</p>
+                        </article>
+                        <article class="card">
+                            <img src="images/dns.svg" alt="Дерево DNS-зон">
+                            <h3>DNS</h3>
+                            <p>Собственные имена для внутренних и публичных сервисов</p>
+                        </article>
+                    </div>
+                    <p class="more">
+                        <a href="stack.html">Все компоненты</a>
+                    </p>
+                </section>
+            </main>
+
+            <aside class="right">
+                <h2>Коротко</h2>
+                <ul class="facts">
+                    <li>
+                        <b>4</b> шага развёртывания
+                    </li>
+                    <li>
+                        <b>LXC + VM</b> на одном хосте
+                    </li>
+                    <li>
+                        <b>1</b> мини-ПК для старта
+                    </li>
+                </ul>
+            </aside>
+        </div>
+    </body>
+</html>

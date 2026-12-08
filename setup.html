@@ -1,0 +1,65 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="grid">
+            <header class="header">
+                <h1>Home Lab</h1>
+                <p>В каком порядке разворачивать лабораторию</p>
+            </header>
+            
+
+            <nav class="menu">
+                <ul>
+                    <li>
+                        <a href="index.html">Главная</a>
+                        <a href="stack.html">Компоненты</a>
+                        <a href="setup.html" aria-current="page">Порядок работ</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <main class="main">
+                <section>
+                    <h2>Порядок работ</h2>
+                    <div class="cards">
+                        <article class="card cardText">
+                            <h3>1. Proxmox</h3>
+                            <p>Установите гипервизор и создайте шаблоны контейнеров для будущих сервисов</p>
+                        </article>
+
+                        <article class="card cardText">
+                            <h3>2. Файрвол</h3>
+                            <p>Поднимите границу сети и разделите её на сегменты до появления сервисов</p>
+                        </article>
+
+                        <article class="card cardText">
+                            <h3>3. DNS</h3>
+                            <p>Настройте зоны для внутренних имён и добавьте фильтрацию запросов</p>
+                        </article>
+
+                        <article class="card cardText">
+                            <h3>4. Защита</h3>
+                            <p>Закройте лишние порты, включите вход по ключам и настройте обновления</p>
+                        </article>
+                    </div>
+                </section>
+            </main>
+
+            <aside class="right">
+                <h2>Контакты</h2>
+                <p>Вопросы и предложения: </p>
+                <p>
+                    <a href="malito: support@homelab.example">support@homelab.example</a>
+                </p>
+            </aside>
+
+            <footer class="footer">
+                <p>Home Lab</p>
+            </footer>
+        </div>
+    </body>
+</html>

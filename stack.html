@@ -1,0 +1,79 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="grid">
+            <header class="header">
+                <h1>Home Lab</h1>
+                <p>Из чего состоит лаборатория и зачем нужен каждый слой</p>
+            </header>
+            
+
+            <nav class="menu">
+                <ul>
+                    <li>
+                        <a href="index.html">Главная</a>
+                        <a href="stack.html" aria-current="page">Компоненты</a>
+                        <a href="setup.html">Порядок работ</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <main class="main">
+                <section>
+                    <h2>Компоненты</h2>
+                    <div class="cards">
+                        <article class="card">
+                            <img src="images/proxmox.svg" alt="Виртуальные машины и контейнеры">
+                            <h3>Proxmox</h3>
+                            <p>Гипервизор: виртуальные машины и LXC-контейнеры на одном хосте</p>
+                        </article>
+
+                        <article class="card">
+                            <img src="images/firewall.svg" alt="Схема сегментов сети">
+                            <h3>Файрвол</h3>
+                            <p>Граница сети: правила, сегментация, доступ извне. Подойдут OPNsense или pf</p>
+                        </article>
+
+                        <article class="card">
+                            <img src="images/dns.svg" alt="Дерево DNS-зон">
+                            <h3>DNS</h3>
+                            <p>Bind9 или Pi-hole: свои имена для сервисов и фильтрация рекламы</p>
+                        </article>
+
+                        <article class="card">
+                            <img src="images/lock.svg" alt="Замок">
+                            <h3>Защита</h3>
+                            <p>Обновления, вход по SSH-ключам и минимум открытых портов</p>
+                        </article>
+                    </div>
+                </section>
+            </main>
+
+            <aside class="right">
+                <h2>Инструменты</h2>
+                <ul class="facts">
+                    <li>
+                        <b>Proxmox</b> VE
+                    </li>
+                    <li>
+                        <b>OPNsense</b> файрвол
+                    </li>
+                    <li>
+                        <b>Bind9</b> DNS
+                    </li>
+                    <li>
+                        <b>nginx</b> веб-сервер
+                    </li>
+                </ul>
+            </aside>
+
+            <footer class="footer">
+                <p>Home Lab</p>
+            </footer>
+        </div>
+    </body>
+</html>
